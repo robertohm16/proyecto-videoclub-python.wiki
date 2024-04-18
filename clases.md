@@ -1,3 +1,6 @@
+
+![clases_proyecto](https://github.com/robertohm16/proyecto-videoclub-python/assets/166594967/4ec98642-9780-4c6f-8e21-f7cff383366f)
+
 #clase Pelicula
 atributos 
 	Titulo: "El título de la película."
