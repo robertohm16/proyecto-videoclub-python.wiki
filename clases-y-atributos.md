@@ -1,9 +1,13 @@
+ 
 #clase videoclub
 #atributos:
 	Fecha_promocion :" Fecha de la promoción"
 	Nombre_promoción : 
 	Total_usuario: "Realiza la suma de socios de nuestro videoclub"
-
+	Eventos_especiales:
+    Fecha_eventos_especiales:
+	Fecha_proyecciones:
+     
 #metodos : 
 	Sumar_puntos_usuario : "metodo que realiza la suma total de puntos"
 	Total_peliculas_alquiladas: "suma el total de películas que han sido alquiladas"
@@ -80,52 +84,3 @@
 	Agregar_actor: "Método para permitir la adición de nuevos actores a la lista de actores de la película."
 	Precio_alquiler: "Metodo para saber el precio de alquiler de la película seleccionada"
 	Stock_peliculas : "Metodo para saber el stock de alquiler de la película seleccionada"
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
